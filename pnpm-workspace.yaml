@@ -10,9 +10,9 @@ catalog:
   eslint-plugin-zod-core: 2.1.4
   eslint-plugin-zod-mini: 2.2.0
   oxfmt: 0.79.0
-  oxlint: 1.94.0
+  oxlint: 1.95.0
   typescript: 6.0.3
-  typescript-eslint: 8.73.0
+  typescript-eslint: 8.74.0
   zod: 4.6.7
 
 minimumReleaseAge: 1440 # 1 day
