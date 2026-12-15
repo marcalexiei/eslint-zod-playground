@@ -47,6 +47,21 @@ exports[`hono-aliased 1`] = `
 ]
 `;
 
+exports[`openapi-chain 1`] = `
+[
+  {
+    "ruleId": "zod/no-coerce-boolean",
+    "line": 4,
+    "message": "\`z.coerce.boolean()\` uses \`Boolean()\`, so any non-empty string (including \`\\"false\\"\`) becomes \`true\`. Use \`z.stringbool()\` or an explicit string transform such as \`z.string().transform((v) => v === \\"true\\")\` instead."
+  },
+  {
+    "ruleId": "zod/prefer-meta-last",
+    "line": 9,
+    "message": "The \`.meta()\` methods should be the last one called"
+  }
+]
+`;
+
 exports[`re-export 1`] = `
 [
   {
@@ -58,6 +73,16 @@ exports[`re-export 1`] = `
     "ruleId": "zod/no-any-schema",
     "line": 5,
     "message": "Using \`z.any()\` is not allowed. Please use a more specific schema."
+  }
+]
+`;
+
+exports[`type-reference 1`] = `
+[
+  {
+    "ruleId": "zod/consistent-schema-output-type-style",
+    "line": 5,
+    "message": "Use output instead of infer."
   }
 ]
 `;

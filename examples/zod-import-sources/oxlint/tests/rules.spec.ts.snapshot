@@ -52,6 +52,23 @@ exports[`hono-aliased > oxlint.config.ts 1`] = `
 ]
 `;
 
+exports[`openapi-chain > oxlint.config.ts 1`] = `
+[
+  {
+    "filename": "src/rules/openapi-chain.ts",
+    "message": "\`z.coerce.boolean()\` uses \`Boolean()\`, so any non-empty string (including \`\\"false\\"\`) becomes \`true\`. Use \`z.stringbool()\` or an explicit string transform such as \`z.string().transform((v) => v === \\"true\\")\` instead.",
+    "code": "zod(no-coerce-boolean)",
+    "severity": "error"
+  },
+  {
+    "filename": "src/rules/openapi-chain.ts",
+    "message": "The \`.meta()\` methods should be the last one called",
+    "code": "zod(prefer-meta-last)",
+    "severity": "error"
+  }
+]
+`;
+
 exports[`re-export > oxlint.config.ts 1`] = `
 [
   {
@@ -64,6 +81,17 @@ exports[`re-export > oxlint.config.ts 1`] = `
     "filename": "src/rules/re-export.ts",
     "message": "Using \`z.any()\` is not allowed. Please use a more specific schema.",
     "code": "zod(no-any-schema)",
+    "severity": "error"
+  }
+]
+`;
+
+exports[`type-reference > oxlint.config.ts 1`] = `
+[
+  {
+    "filename": "src/rules/type-reference.ts",
+    "message": "Use output instead of infer.",
+    "code": "zod(consistent-schema-output-type-style)",
     "severity": "error"
   }
 ]

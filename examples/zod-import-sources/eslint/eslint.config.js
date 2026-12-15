@@ -39,6 +39,18 @@ export default defineConfig(
     },
   },
   {
+    files: ['src/rules/type-reference.ts'],
+    rules: {
+      'zod/consistent-schema-output-type-style': ['error'],
+    },
+  },
+  {
+    files: ['src/rules/openapi-chain.ts'],
+    rules: {
+      'zod/prefer-meta-last': ['error'],
+    },
+  },
+  {
     files: ['src/rules/consistent-import-source.ts'],
     rules: {
       'zod/consistent-import-source': ['error', { sources: ['@hono/zod-openapi'] }],
