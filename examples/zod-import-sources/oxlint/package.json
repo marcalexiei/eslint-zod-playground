@@ -2,6 +2,10 @@
   "name": "@eslint-plugin-zod-playground/zod-import-sources-oxlint",
   "private": true,
   "type": "module",
+  "imports": {
+    "#zod": "./src/lib/zod.ts",
+    "#zod-default": "./src/lib/zod-default.ts"
+  },
   "scripts": {
     "test": "node --test tests/*.spec.ts",
     "test:update": "node --test --test-update-snapshots tests/*.spec.ts"

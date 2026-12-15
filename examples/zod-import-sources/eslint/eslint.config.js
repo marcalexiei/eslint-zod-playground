@@ -51,7 +51,7 @@ export default defineConfig(
     },
   },
   {
-    files: ['src/rules/consistent-import-source.ts'],
+    files: ['src/rules/consistent-import-source.ts', 'src/rules/consistent-import-source-named.ts'],
     rules: {
       'zod/consistent-import-source': ['error', { sources: ['@hono/zod-openapi'] }],
     },

@@ -6,6 +6,19 @@ exports[`consistent-import-source > oxlint.config.ts 1`] = `
 [
   {
     "filename": "src/rules/consistent-import-source.ts",
+    "line": 1,
+    "message": "\\"zod\\" is not allowed. Available values are: \\"@hono/zod-openapi\\"",
+    "code": "zod(consistent-import-source)",
+    "severity": "error"
+  }
+]
+`;
+
+exports[`consistent-import-source-named > oxlint.config.ts 1`] = `
+[
+  {
+    "filename": "src/rules/consistent-import-source-named.ts",
+    "line": 1,
     "message": "\\"zod\\" is not allowed. Available values are: \\"@hono/zod-openapi\\"",
     "code": "zod(consistent-import-source)",
     "severity": "error"
@@ -17,6 +30,7 @@ exports[`default-export > oxlint.config.ts 1`] = `
 [
   {
     "filename": "src/rules/default-export.ts",
+    "line": 3,
     "message": "\`z.coerce.boolean()\` uses \`Boolean()\`, so any non-empty string (including \`\\"false\\"\`) becomes \`true\`. Use \`z.stringbool()\` or an explicit string transform such as \`z.string().transform((v) => v === \\"true\\")\` instead.",
     "code": "zod(no-coerce-boolean)",
     "severity": "error"
@@ -28,12 +42,14 @@ exports[`hono > oxlint.config.ts 1`] = `
 [
   {
     "filename": "src/rules/hono.ts",
+    "line": 3,
     "message": "\`z.coerce.boolean()\` uses \`Boolean()\`, so any non-empty string (including \`\\"false\\"\`) becomes \`true\`. Use \`z.stringbool()\` or an explicit string transform such as \`z.string().transform((v) => v === \\"true\\")\` instead.",
     "code": "zod(no-coerce-boolean)",
     "severity": "error"
   },
   {
     "filename": "src/rules/hono.ts",
+    "line": 4,
     "message": "Using \`z.any()\` is not allowed. Please use a more specific schema.",
     "code": "zod(no-any-schema)",
     "severity": "error"
@@ -45,6 +61,7 @@ exports[`hono-aliased > oxlint.config.ts 1`] = `
 [
   {
     "filename": "src/rules/hono-aliased.ts",
+    "line": 3,
     "message": "\`z.coerce.boolean()\` uses \`Boolean()\`, so any non-empty string (including \`\\"false\\"\`) becomes \`true\`. Use \`z.stringbool()\` or an explicit string transform such as \`z.string().transform((v) => v === \\"true\\")\` instead.",
     "code": "zod(no-coerce-boolean)",
     "severity": "error"
@@ -56,18 +73,21 @@ exports[`openapi-chain > oxlint.config.ts 1`] = `
 [
   {
     "filename": "src/rules/openapi-chain.ts",
+    "line": 12,
     "message": "The \`.meta()\` methods should be the last one called",
     "code": "zod(prefer-meta-last)",
     "severity": "error"
   },
   {
     "filename": "src/rules/openapi-chain.ts",
+    "line": 17,
     "message": "The \`.meta()\` methods should be the last one called",
     "code": "zod(prefer-meta-last)",
     "severity": "error"
   },
   {
     "filename": "src/rules/openapi-chain.ts",
+    "line": 20,
     "message": "The \`.meta()\` methods should be the last one called",
     "code": "zod(prefer-meta-last)",
     "severity": "error"
@@ -79,12 +99,14 @@ exports[`re-export > oxlint.config.ts 1`] = `
 [
   {
     "filename": "src/rules/re-export.ts",
+    "line": 4,
     "message": "\`z.coerce.boolean()\` uses \`Boolean()\`, so any non-empty string (including \`\\"false\\"\`) becomes \`true\`. Use \`z.stringbool()\` or an explicit string transform such as \`z.string().transform((v) => v === \\"true\\")\` instead.",
     "code": "zod(no-coerce-boolean)",
     "severity": "error"
   },
   {
     "filename": "src/rules/re-export.ts",
+    "line": 5,
     "message": "Using \`z.any()\` is not allowed. Please use a more specific schema.",
     "code": "zod(no-any-schema)",
     "severity": "error"
@@ -96,6 +118,7 @@ exports[`type-only-import > oxlint.config.ts 1`] = `
 [
   {
     "filename": "src/rules/type-only-import.ts",
+    "line": 5,
     "message": "Use output instead of infer.",
     "code": "zod(consistent-schema-output-type-style)",
     "severity": "error"
@@ -107,6 +130,7 @@ exports[`type-reference > oxlint.config.ts 1`] = `
 [
   {
     "filename": "src/rules/type-reference.ts",
+    "line": 5,
     "message": "Use output instead of infer.",
     "code": "zod(consistent-schema-output-type-style)",
     "severity": "error"

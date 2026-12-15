@@ -5,6 +5,7 @@ interface Diagnostic {
   message: string;
   code: string;
   severity: string;
+  labels: Array<{ span: { line: number } }>;
 }
 
 /** Runs Oxlint on one file; `config` picks a config file instead of the discovered `oxlint.config.ts`. */
@@ -18,8 +19,9 @@ export function runOxlint(filePath: string, config?: string) {
 
   return {
     code: status,
-    diagnostics: diagnostics.map(({ filename, message, code, severity }) => ({
+    diagnostics: diagnostics.map(({ filename, labels, message, code, severity }) => ({
       filename,
+      line: labels[0]?.span.line,
       message,
       code,
       severity,
