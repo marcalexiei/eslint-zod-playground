@@ -12,3 +12,7 @@ Each plugin has one package per linter under `examples/<plugin>/`:
 
 - `eslint` owns the fixtures in `src`;
 - `oxlint` symlinks `src` to the ESLint one and does not depend on ESLint.
+
+`examples/zod-import-sources/` follows the same layout for the `importSources` setting of `eslint-plugin-zod`:
+it lints schemas imported through [`@hono/zod-openapi`](https://github.com/honojs/middleware/tree/main/packages/zod-openapi) and through a project re-export (`#zod`).
+Its Oxlint package also checks that `oxlintrc.json` reads the same settings as `oxlint.config.ts`.

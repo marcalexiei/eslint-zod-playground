@@ -1,0 +1,59 @@
+exports[`consistent-import > oxlint.config.ts 1`] = `
+[]
+`;
+
+exports[`consistent-import-source > oxlint.config.ts 1`] = `
+[
+  {
+    "filename": "src/rules/consistent-import-source.ts",
+    "message": "\\"zod\\" is not allowed. Available values are: \\"@hono/zod-openapi\\"",
+    "code": "zod(consistent-import-source)",
+    "severity": "error"
+  }
+]
+`;
+
+exports[`hono > oxlint.config.ts 1`] = `
+[
+  {
+    "filename": "src/rules/hono.ts",
+    "message": "\`z.coerce.boolean()\` uses \`Boolean()\`, so any non-empty string (including \`\\"false\\"\`) becomes \`true\`. Use \`z.stringbool()\` or an explicit string transform such as \`z.string().transform((v) => v === \\"true\\")\` instead.",
+    "code": "zod(no-coerce-boolean)",
+    "severity": "error"
+  },
+  {
+    "filename": "src/rules/hono.ts",
+    "message": "Using \`z.any()\` is not allowed. Please use a more specific schema.",
+    "code": "zod(no-any-schema)",
+    "severity": "error"
+  }
+]
+`;
+
+exports[`hono-aliased > oxlint.config.ts 1`] = `
+[
+  {
+    "filename": "src/rules/hono-aliased.ts",
+    "message": "\`z.coerce.boolean()\` uses \`Boolean()\`, so any non-empty string (including \`\\"false\\"\`) becomes \`true\`. Use \`z.stringbool()\` or an explicit string transform such as \`z.string().transform((v) => v === \\"true\\")\` instead.",
+    "code": "zod(no-coerce-boolean)",
+    "severity": "error"
+  }
+]
+`;
+
+exports[`re-export > oxlint.config.ts 1`] = `
+[
+  {
+    "filename": "src/rules/re-export.ts",
+    "message": "\`z.coerce.boolean()\` uses \`Boolean()\`, so any non-empty string (including \`\\"false\\"\`) becomes \`true\`. Use \`z.stringbool()\` or an explicit string transform such as \`z.string().transform((v) => v === \\"true\\")\` instead.",
+    "code": "zod(no-coerce-boolean)",
+    "severity": "error"
+  },
+  {
+    "filename": "src/rules/re-export.ts",
+    "message": "Using \`z.any()\` is not allowed. Please use a more specific schema.",
+    "code": "zod(no-any-schema)",
+    "severity": "error"
+  }
+]
+`;

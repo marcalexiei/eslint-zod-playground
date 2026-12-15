@@ -1,0 +1,53 @@
+exports[`consistent-import 1`] = `
+[]
+`;
+
+exports[`consistent-import-source 1`] = `
+[
+  {
+    "ruleId": "zod/consistent-import-source",
+    "line": 1,
+    "message": "\\"zod\\" is not allowed. Available values are: \\"@hono/zod-openapi\\""
+  }
+]
+`;
+
+exports[`hono 1`] = `
+[
+  {
+    "ruleId": "zod/no-coerce-boolean",
+    "line": 3,
+    "message": "\`z.coerce.boolean()\` uses \`Boolean()\`, so any non-empty string (including \`\\"false\\"\`) becomes \`true\`. Use \`z.stringbool()\` or an explicit string transform such as \`z.string().transform((v) => v === \\"true\\")\` instead."
+  },
+  {
+    "ruleId": "zod/no-any-schema",
+    "line": 4,
+    "message": "Using \`z.any()\` is not allowed. Please use a more specific schema."
+  }
+]
+`;
+
+exports[`hono-aliased 1`] = `
+[
+  {
+    "ruleId": "zod/no-coerce-boolean",
+    "line": 3,
+    "message": "\`z.coerce.boolean()\` uses \`Boolean()\`, so any non-empty string (including \`\\"false\\"\`) becomes \`true\`. Use \`z.stringbool()\` or an explicit string transform such as \`z.string().transform((v) => v === \\"true\\")\` instead."
+  }
+]
+`;
+
+exports[`re-export 1`] = `
+[
+  {
+    "ruleId": "zod/no-coerce-boolean",
+    "line": 4,
+    "message": "\`z.coerce.boolean()\` uses \`Boolean()\`, so any non-empty string (including \`\\"false\\"\`) becomes \`true\`. Use \`z.stringbool()\` or an explicit string transform such as \`z.string().transform((v) => v === \\"true\\")\` instead."
+  },
+  {
+    "ruleId": "zod/no-any-schema",
+    "line": 5,
+    "message": "Using \`z.any()\` is not allowed. Please use a more specific schema."
+  }
+]
+`;

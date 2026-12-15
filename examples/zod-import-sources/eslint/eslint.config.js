@@ -1,0 +1,43 @@
+// @ts-check
+import eslint from '@eslint/js';
+import eslintPluginZod from 'eslint-plugin-zod';
+import { defineConfig } from 'eslint/config';
+import tseslint from 'typescript-eslint';
+
+export default defineConfig(
+  eslint.configs.recommended,
+  tseslint.configs.recommended,
+  {
+    languageOptions: {
+      parserOptions: {
+        projectService: {
+          allowDefaultProject: ['eslint.config.js'],
+        },
+        tsconfigRootDir: import.meta.dirname,
+      },
+    },
+  },
+  {
+    settings: {
+      zod: {
+        importSources: ['#zod', { source: '@hono/zod-openapi', export: 'z' }],
+      },
+    },
+  },
+  {
+    ...eslintPluginZod.configs.recommended,
+    files: ['src/**'],
+  },
+  {
+    files: ['src/rules/consistent-import.ts'],
+    rules: {
+      'zod/consistent-import': ['error'],
+    },
+  },
+  {
+    files: ['src/rules/consistent-import-source.ts'],
+    rules: {
+      'zod/consistent-import-source': ['error', { sources: ['@hono/zod-openapi'] }],
+    },
+  },
+);

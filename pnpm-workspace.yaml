@@ -3,12 +3,14 @@ packages:
 
 catalog:
   '@eslint/js': 10.0.1
+  '@hono/zod-openapi': 1.6.4
   '@marcalexiei/oxfmt-config': 2.0.1
   '@types/node': 26.6.6
   eslint: 10.15.0
   eslint-plugin-zod: 5.3.0
   eslint-plugin-zod-core: 2.1.4
   eslint-plugin-zod-mini: 2.2.0
+  hono: 5.0.2
   oxfmt: 0.79.0
   oxlint: 1.94.0
   typescript: 6.0.3
