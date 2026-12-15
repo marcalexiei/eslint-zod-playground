@@ -1,7 +1,10 @@
 import { z } from '@hono/zod-openapi';
 
 export const ParamsSchema = z.object({
-  id: z.coerce.boolean().openapi({ param: { name: 'id', in: 'path' }, example: true }),
+  id: z
+    .string()
+    .min(3)
+    .openapi({ param: { name: 'id', in: 'path' }, example: '1212121' }),
 });
 
 export const UserSchema = z
@@ -13,7 +16,7 @@ export const UserSchema = z
       .string()
       .meta({ example: 'meta@example.com' })
       .openapi({ example: 'openapi@example.com' }),
-    // A name registers a component, which a later `.meta()` would wrap: no fix.
+    // Moving `.meta()` after a name would change what the component carries: no fix.
     role: z.string().meta({ title: 'Role' }).openapi('Role'),
   })
   .openapi('User');

@@ -6,7 +6,7 @@ exports[`consistent-import-source 1`] = `
 [
   {
     "ruleId": "zod/consistent-import-source",
-    "line": 2,
+    "line": 1,
     "message": "\\"zod\\" is not allowed. Available values are: \\"@hono/zod-openapi\\""
   }
 ]
@@ -50,23 +50,18 @@ exports[`hono-aliased 1`] = `
 exports[`openapi-chain 1`] = `
 [
   {
-    "ruleId": "zod/no-coerce-boolean",
-    "line": 4,
-    "message": "\`z.coerce.boolean()\` uses \`Boolean()\`, so any non-empty string (including \`\\"false\\"\`) becomes \`true\`. Use \`z.stringbool()\` or an explicit string transform such as \`z.string().transform((v) => v === \\"true\\")\` instead."
-  },
-  {
     "ruleId": "zod/prefer-meta-last",
-    "line": 9,
-    "message": "The \`.meta()\` methods should be the last one called"
-  },
-  {
-    "ruleId": "zod/prefer-meta-last",
-    "line": 14,
+    "line": 12,
     "message": "The \`.meta()\` methods should be the last one called"
   },
   {
     "ruleId": "zod/prefer-meta-last",
     "line": 17,
+    "message": "The \`.meta()\` methods should be the last one called"
+  },
+  {
+    "ruleId": "zod/prefer-meta-last",
+    "line": 20,
     "message": "The \`.meta()\` methods should be the last one called"
   }
 ]

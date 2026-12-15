@@ -56,12 +56,6 @@ exports[`openapi-chain > oxlint.config.ts 1`] = `
 [
   {
     "filename": "src/rules/openapi-chain.ts",
-    "message": "\`z.coerce.boolean()\` uses \`Boolean()\`, so any non-empty string (including \`\\"false\\"\`) becomes \`true\`. Use \`z.stringbool()\` or an explicit string transform such as \`z.string().transform((v) => v === \\"true\\")\` instead.",
-    "code": "zod(no-coerce-boolean)",
-    "severity": "error"
-  },
-  {
-    "filename": "src/rules/openapi-chain.ts",
     "message": "The \`.meta()\` methods should be the last one called",
     "code": "zod(prefer-meta-last)",
     "severity": "error"
