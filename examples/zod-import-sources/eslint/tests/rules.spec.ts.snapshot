@@ -6,8 +6,18 @@ exports[`consistent-import-source 1`] = `
 [
   {
     "ruleId": "zod/consistent-import-source",
-    "line": 1,
+    "line": 2,
     "message": "\\"zod\\" is not allowed. Available values are: \\"@hono/zod-openapi\\""
+  }
+]
+`;
+
+exports[`default-export 1`] = `
+[
+  {
+    "ruleId": "zod/no-coerce-boolean",
+    "line": 3,
+    "message": "\`z.coerce.boolean()\` uses \`Boolean()\`, so any non-empty string (including \`\\"false\\"\`) becomes \`true\`. Use \`z.stringbool()\` or an explicit string transform such as \`z.string().transform((v) => v === \\"true\\")\` instead."
   }
 ]
 `;

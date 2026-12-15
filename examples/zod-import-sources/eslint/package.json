@@ -3,7 +3,8 @@
   "private": true,
   "type": "module",
   "imports": {
-    "#zod": "./src/lib/zod.ts"
+    "#zod": "./src/lib/zod.ts",
+    "#zod-default": "./src/lib/zod-default.ts"
   },
   "scripts": {
     "test": "node --test tests/*.spec.ts",

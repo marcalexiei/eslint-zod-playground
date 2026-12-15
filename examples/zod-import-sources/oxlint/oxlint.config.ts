@@ -7,7 +7,11 @@ export default defineConfig({
   },
   settings: {
     zod: {
-      importSources: ['#zod', { source: '@hono/zod-openapi', export: 'z' }],
+      importSources: [
+        '#zod',
+        { source: '#zod-default', export: 'default' },
+        { source: '@hono/zod-openapi', export: 'z' },
+      ],
     },
   },
   rules: {
