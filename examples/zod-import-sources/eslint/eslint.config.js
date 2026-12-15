@@ -39,7 +39,7 @@ export default defineConfig(
     },
   },
   {
-    files: ['src/rules/type-reference.ts'],
+    files: ['src/rules/type-reference.ts', 'src/rules/type-only-import.ts'],
     rules: {
       'zod/consistent-schema-output-type-style': ['error'],
     },

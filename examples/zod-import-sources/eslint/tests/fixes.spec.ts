@@ -3,6 +3,8 @@ import { it } from 'node:test';
 
 import { fix } from './test-utils.ts';
 
-it('openapi-chain', async (t) => {
-  t.assert.snapshot(await fix(path.join(import.meta.dirname, '../src/rules/openapi-chain.ts')));
-});
+for (const name of ['openapi-chain', 'type-reference']) {
+  it(name, async (t) => {
+    t.assert.snapshot(await fix(path.join(import.meta.dirname, `../src/rules/${name}.ts`)));
+  });
+}
