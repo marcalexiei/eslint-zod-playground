@@ -65,6 +65,18 @@ exports[`openapi-chain > oxlint.config.ts 1`] = `
     "message": "The \`.meta()\` methods should be the last one called",
     "code": "zod(prefer-meta-last)",
     "severity": "error"
+  },
+  {
+    "filename": "src/rules/openapi-chain.ts",
+    "message": "The \`.meta()\` methods should be the last one called",
+    "code": "zod(prefer-meta-last)",
+    "severity": "error"
+  },
+  {
+    "filename": "src/rules/openapi-chain.ts",
+    "message": "The \`.meta()\` methods should be the last one called",
+    "code": "zod(prefer-meta-last)",
+    "severity": "error"
   }
 ]
 `;
