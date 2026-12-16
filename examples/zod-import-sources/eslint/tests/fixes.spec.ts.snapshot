@@ -1,3 +1,7 @@
+exports[`openapi-chain 1`] = `
+null
+`;
+
 exports[`type-reference 1`] = `
 "import { z } from '@hono/zod-openapi';\\n\\nexport const UserSchema = z.object({ id: z.uuid() });\\n\\nexport type User = z.output<typeof UserSchema>;\\n"
 `;

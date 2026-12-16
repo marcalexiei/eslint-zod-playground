@@ -89,12 +89,12 @@ exports[`openapi-chain 1`] = `
 [
   {
     "ruleId": "zod/prefer-meta-last",
-    "line": 14,
+    "line": 7,
     "message": "The \`.meta()\` methods should be the last one called"
   },
   {
     "ruleId": "zod/prefer-meta-last",
-    "line": 16,
+    "line": 8,
     "message": "The \`.meta()\` methods should be the last one called"
   }
 ]
