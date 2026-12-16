@@ -7,7 +7,19 @@ exports[`consistent-import-source > oxlint.config.ts 1`] = `
   {
     "filename": "src/rules/consistent-import-source.ts",
     "line": 1,
-    "message": "\\"zod\\" is not allowed. Available values are: \\"@hono/zod-openapi\\"",
+    "message": "\\"zod\\" is not allowed. Available values are: \\"#zod-default\\", \\"@hono/zod-openapi\\"",
+    "code": "zod(consistent-import-source)",
+    "severity": "error"
+  }
+]
+`;
+
+exports[`consistent-import-source-default > oxlint.config.ts 1`] = `
+[
+  {
+    "filename": "src/rules/consistent-import-source-default.ts",
+    "line": 1,
+    "message": "\\"zod\\" is not allowed. Available values are: \\"#zod-default\\", \\"@hono/zod-openapi\\"",
     "code": "zod(consistent-import-source)",
     "severity": "error"
   }
@@ -19,7 +31,7 @@ exports[`consistent-import-source-named > oxlint.config.ts 1`] = `
   {
     "filename": "src/rules/consistent-import-source-named.ts",
     "line": 1,
-    "message": "\\"zod\\" is not allowed. Available values are: \\"@hono/zod-openapi\\"",
+    "message": "\\"zod\\" is not allowed. Available values are: \\"#zod-default\\", \\"@hono/zod-openapi\\"",
     "code": "zod(consistent-import-source)",
     "severity": "error"
   }

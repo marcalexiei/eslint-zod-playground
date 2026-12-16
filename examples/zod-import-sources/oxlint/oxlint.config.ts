@@ -40,10 +40,14 @@ export default defineConfig({
     {
       files: [
         'src/rules/consistent-import-source.ts',
+        'src/rules/consistent-import-source-default.ts',
         'src/rules/consistent-import-source-named.ts',
       ],
       rules: {
-        'zod/consistent-import-source': ['error', { sources: ['@hono/zod-openapi'] }],
+        'zod/consistent-import-source': [
+          'error',
+          { sources: ['#zod-default', '@hono/zod-openapi'] },
+        ],
       },
     },
   ],

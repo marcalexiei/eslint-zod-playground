@@ -7,7 +7,25 @@ exports[`consistent-import-source 1`] = `
   {
     "ruleId": "zod/consistent-import-source",
     "line": 1,
-    "message": "\\"zod\\" is not allowed. Available values are: \\"@hono/zod-openapi\\""
+    "message": "\\"zod\\" is not allowed. Available values are: \\"#zod-default\\", \\"@hono/zod-openapi\\""
+  }
+]
+`;
+
+exports[`consistent-import-source-default 1`] = `
+[
+  {
+    "ruleId": "zod/consistent-import-source",
+    "line": 1,
+    "message": "\\"zod\\" is not allowed. Available values are: \\"#zod-default\\", \\"@hono/zod-openapi\\"",
+    "suggestions": [
+      "Replace \\"zod\\" with \\"#zod-default\\""
+    ]
+  },
+  {
+    "ruleId": "zod/consistent-import",
+    "line": 1,
+    "message": "Use a namespace import for Zod."
   }
 ]
 `;
@@ -17,7 +35,7 @@ exports[`consistent-import-source-named 1`] = `
   {
     "ruleId": "zod/consistent-import-source",
     "line": 1,
-    "message": "\\"zod\\" is not allowed. Available values are: \\"@hono/zod-openapi\\"",
+    "message": "\\"zod\\" is not allowed. Available values are: \\"#zod-default\\", \\"@hono/zod-openapi\\"",
     "suggestions": [
       "Replace \\"zod\\" with \\"@hono/zod-openapi\\""
     ]
