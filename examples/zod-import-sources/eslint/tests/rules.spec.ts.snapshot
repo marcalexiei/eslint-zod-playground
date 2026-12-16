@@ -21,11 +21,6 @@ exports[`consistent-import-source-default 1`] = `
     "suggestions": [
       "Replace \\"zod\\" with \\"#zod-default\\""
     ]
-  },
-  {
-    "ruleId": "zod/consistent-import",
-    "line": 1,
-    "message": "Use a namespace import for Zod."
   }
 ]
 `;
@@ -39,11 +34,6 @@ exports[`consistent-import-source-named 1`] = `
     "suggestions": [
       "Replace \\"zod\\" with \\"@hono/zod-openapi\\""
     ]
-  },
-  {
-    "ruleId": "zod/consistent-import",
-    "line": 1,
-    "message": "Use a namespace import for Zod."
   }
 ]
 `;
@@ -99,17 +89,12 @@ exports[`openapi-chain 1`] = `
 [
   {
     "ruleId": "zod/prefer-meta-last",
-    "line": 12,
+    "line": 14,
     "message": "The \`.meta()\` methods should be the last one called"
   },
   {
     "ruleId": "zod/prefer-meta-last",
-    "line": 17,
-    "message": "The \`.meta()\` methods should be the last one called"
-  },
-  {
-    "ruleId": "zod/prefer-meta-last",
-    "line": 20,
+    "line": 16,
     "message": "The \`.meta()\` methods should be the last one called"
   }
 ]

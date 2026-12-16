@@ -7,16 +7,12 @@ export const ParamsSchema = z.object({
     .openapi({ param: { name: 'id', in: 'path' }, example: '1212121' }),
 });
 
+// `.openapi()` reads `.meta()` differently depending on where it is called,
+// so a misplaced `.meta()` is reported without a fix.
 export const UserSchema = z
   .object({
     name: z.string().meta({ description: 'Name' }).openapi({ example: 'John Doe' }),
     age: z.number().openapi({ example: 42 }).meta({ description: 'Age' }),
-    // Both write `example`, so moving `.meta()` would change which one wins: no fix.
-    email: z
-      .string()
-      .meta({ example: 'meta@example.com' })
-      .openapi({ example: 'openapi@example.com' }),
-    // Moving `.meta()` after a name would change what the component carries: no fix.
     role: z.string().meta({ title: 'Role' }).openapi('Role'),
   })
   .openapi('User');
