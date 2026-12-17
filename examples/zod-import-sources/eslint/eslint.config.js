@@ -52,7 +52,7 @@ export default defineConfig(
     ],
     rules: {
       'zod/consistent-import-source': ['error', { sources: ['#zod-default', '@hono/zod-openapi'] }],
-      // Kept to `consistent-import.ts`, as in the Oxlint configs.
+      // Would also report these zod imports; Oxlint enables it for `consistent-import.ts` only.
       'zod/consistent-import': 'off',
     },
   },
