@@ -8,16 +8,6 @@ export default defineConfig(
   eslint.configs.recommended,
   tseslint.configs.recommended,
   {
-    languageOptions: {
-      parserOptions: {
-        projectService: {
-          allowDefaultProject: ['eslint.config.js'],
-        },
-        tsconfigRootDir: import.meta.dirname,
-      },
-    },
-  },
-  {
     ...eslintPluginZodCore.configs.recommended,
     files: ['src/**'],
   },

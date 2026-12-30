@@ -2,153 +2,39 @@ import eslintPluginZod from 'eslint-plugin-zod';
 import { defineConfig } from 'oxlint';
 
 export default defineConfig({
-  plugins: ['typescript'],
   jsPlugins: ['eslint-plugin-zod'],
   categories: {
     correctness: 'off',
   },
-  env: {
-    builtin: true,
-  },
   rules: {
-    'constructor-super': 'error',
-    'for-direction': 'error',
-    'no-async-promise-executor': 'error',
-    'no-case-declarations': 'error',
-    'no-class-assign': 'error',
-    'no-compare-neg-zero': 'error',
-    'no-cond-assign': 'error',
-    'no-const-assign': 'error',
-    'no-constant-binary-expression': 'error',
-    'no-constant-condition': 'error',
-    'no-control-regex': 'error',
-    'no-debugger': 'error',
-    'no-delete-var': 'error',
-    'no-dupe-class-members': 'error',
-    'no-dupe-else-if': 'error',
-    'no-dupe-keys': 'error',
-    'no-duplicate-case': 'error',
-    'no-empty': 'error',
-    'no-empty-character-class': 'error',
-    'no-empty-pattern': 'error',
-    'no-empty-static-block': 'error',
-    'no-ex-assign': 'error',
-    'no-extra-boolean-cast': 'error',
-    'no-fallthrough': 'error',
-    'no-func-assign': 'error',
-    'no-global-assign': 'error',
-    'no-import-assign': 'error',
-    'no-invalid-regexp': 'error',
-    'no-irregular-whitespace': 'error',
-    'no-loss-of-precision': 'error',
-    'no-misleading-character-class': 'error',
-    'no-new-native-nonconstructor': 'error',
-    'no-nonoctal-decimal-escape': 'error',
-    'no-obj-calls': 'error',
-    'no-prototype-builtins': 'error',
-    'no-redeclare': 'error',
-    'no-regex-spaces': 'error',
-    'no-self-assign': 'error',
-    'no-setter-return': 'error',
-    'no-shadow-restricted-names': 'error',
-    'no-sparse-arrays': 'error',
-    'no-this-before-super': 'error',
-    'no-unassigned-vars': 'error',
-    'no-unexpected-multiline': 'error',
-    'no-unsafe-finally': 'error',
-    'no-unsafe-negation': 'error',
-    'no-unsafe-optional-chaining': 'error',
-    'no-unused-labels': 'error',
-    'no-unused-private-class-members': 'error',
-    'no-unused-vars': 'error',
-    'no-useless-backreference': 'error',
-    'no-useless-catch': 'error',
-    'no-useless-escape': 'error',
-    'no-with': 'error',
-    'preserve-caught-error': 'error',
-    'require-yield': 'error',
-    'use-isnan': 'error',
-    'valid-typeof': 'error',
-    '@typescript-eslint/ban-ts-comment': 'error',
-    'no-array-constructor': 'error',
-    '@typescript-eslint/no-duplicate-enum-values': 'error',
-    '@typescript-eslint/no-empty-object-type': 'error',
-    '@typescript-eslint/no-explicit-any': 'error',
-    '@typescript-eslint/no-extra-non-null-assertion': 'error',
-    '@typescript-eslint/no-misused-new': 'error',
-    '@typescript-eslint/no-namespace': 'error',
-    '@typescript-eslint/no-non-null-asserted-optional-chain': 'error',
-    '@typescript-eslint/no-require-imports': 'error',
-    '@typescript-eslint/no-this-alias': 'error',
-    '@typescript-eslint/no-unnecessary-type-constraint': 'error',
-    '@typescript-eslint/no-unsafe-declaration-merging': 'error',
-    '@typescript-eslint/no-unsafe-function-type': 'error',
-    'no-unused-expressions': 'error',
-    '@typescript-eslint/no-wrapper-object-types': 'error',
-    '@typescript-eslint/prefer-as-const': 'error',
-    '@typescript-eslint/prefer-namespace-keyword': 'error',
-    '@typescript-eslint/triple-slash-reference': 'error',
+    ...eslintPluginZod.configs.recommended.rules,
+    'zod/no-unknown-schema': 'error',
+    'zod/schema-error-property-style': 'error',
   },
   overrides: [
-    {
-      files: ['**/*.ts', '**/*.tsx', '**/*.mts', '**/*.cts'],
-      rules: {
-        'constructor-super': 'off',
-        'no-class-assign': 'off',
-        'no-const-assign': 'off',
-        'no-dupe-class-members': 'off',
-        'no-dupe-keys': 'off',
-        'no-func-assign': 'off',
-        'no-import-assign': 'off',
-        'no-new-native-nonconstructor': 'off',
-        'no-obj-calls': 'off',
-        'no-redeclare': 'off',
-        'no-setter-return': 'off',
-        'no-this-before-super': 'off',
-        'no-unsafe-negation': 'off',
-        'no-var': 'error',
-        'no-with': 'off',
-        'prefer-const': 'error',
-        'prefer-rest-params': 'error',
-        'prefer-spread': 'error',
-      },
-    },
-    {
-      files: ['src/**'],
-      rules: {
-        ...eslintPluginZod.configs.recommended.rules,
-        'zod/no-unknown-schema': 'error',
-        'zod/schema-error-property-style': 'error',
-      },
-      jsPlugins: ['eslint-plugin-zod'],
-    },
     {
       files: ['src/rules-namespace/array-style-function.ts'],
       rules: {
         'zod/array-style': ['error'],
       },
-      jsPlugins: ['eslint-plugin-zod'],
     },
     {
       files: ['src/rules-namespace/consistent-import-source.ts'],
       rules: {
         'zod/consistent-import-source': ['error'],
       },
-      jsPlugins: ['eslint-plugin-zod'],
     },
     {
       files: ['src/rules-namespace/consistent-object-property-key-style.ts'],
       rules: {
         'zod/consistent-object-property-key-style': ['error'],
       },
-      jsPlugins: ['eslint-plugin-zod'],
     },
     {
       files: ['src/rules-namespace/consistent-object-schema-type.ts'],
       rules: {
         'zod/consistent-object-schema-type': ['error'],
       },
-      jsPlugins: ['eslint-plugin-zod'],
     },
     {
       files: ['src/rules-namespace/array-style-method.ts'],
@@ -160,126 +46,108 @@ export default defineConfig({
           },
         ],
       },
-      jsPlugins: ['eslint-plugin-zod'],
     },
     {
       files: ['src/rules-namespace/no-conflicting-checks.ts'],
       rules: {
         'zod/no-conflicting-checks': ['error'],
       },
-      jsPlugins: ['eslint-plugin-zod'],
     },
     {
       files: ['src/rules-namespace/no-dynamic-schema-value.ts'],
       rules: {
         'zod/no-dynamic-schema-value': ['error'],
       },
-      jsPlugins: ['eslint-plugin-zod'],
     },
     {
       files: ['src/rules-namespace/no-function-scoped-schema.ts'],
       rules: {
         'zod/no-function-scoped-schema': ['error'],
       },
-      jsPlugins: ['eslint-plugin-zod'],
     },
     {
       files: ['src/rules-namespace/no-unnecessary-readonly.ts'],
       rules: {
         'zod/no-unnecessary-readonly': ['error'],
       },
-      jsPlugins: ['eslint-plugin-zod'],
     },
     {
       files: ['src/rules-namespace/prefer-enum-over-literal-union.ts'],
       rules: {
         'zod/prefer-enum-over-literal-union': ['error'],
       },
-      jsPlugins: ['eslint-plugin-zod'],
     },
     {
       files: ['src/rules-namespace/prefer-meta.ts'],
       rules: {
         'zod/prefer-meta': ['error'],
       },
-      jsPlugins: ['eslint-plugin-zod'],
     },
     {
       files: ['src/rules-namespace/prefer-meta-last.ts'],
       rules: {
         'zod/prefer-meta-last': ['error'],
       },
-      jsPlugins: ['eslint-plugin-zod'],
     },
     {
       files: ['src/rules-namespace/prefer-nullish.ts'],
       rules: {
         'zod/prefer-nullish': ['error'],
       },
-      jsPlugins: ['eslint-plugin-zod'],
     },
     {
       files: ['src/rules-namespace/prefer-string-schema-with-trim.ts'],
       rules: {
         'zod/prefer-string-schema-with-trim': ['error'],
       },
-      jsPlugins: ['eslint-plugin-zod'],
     },
     {
       files: ['src/rules-namespace/prefer-trim-before-string-length-checks.ts'],
       rules: {
         'zod/prefer-trim-before-string-length-checks': ['error'],
       },
-      jsPlugins: ['eslint-plugin-zod'],
     },
     {
       files: ['src/rules-namespace/prefer-tuple-over-array-length.ts'],
       rules: {
         'zod/prefer-tuple-over-array-length': ['error'],
       },
-      jsPlugins: ['eslint-plugin-zod'],
     },
     {
       files: ['src/rules-namespace/prefer-string-length-over-min-max.ts'],
       rules: {
         'zod/prefer-string-length-over-min-max': ['error'],
       },
-      jsPlugins: ['eslint-plugin-zod'],
     },
     {
       files: ['src/rules-namespace/prefer-map-set-size-over-min-max.ts'],
       rules: {
         'zod/prefer-map-set-size-over-min-max': ['error'],
       },
-      jsPlugins: ['eslint-plugin-zod'],
     },
     {
       files: ['src/rules-namespace/prefer-validate.ts'],
       rules: {
         'zod/prefer-validate': ['error'],
       },
-      jsPlugins: ['eslint-plugin-zod'],
     },
     {
       files: ['src/rules-namespace/union-intersection-style-function.ts'],
       rules: {
         'zod/union-intersection-style': ['error'],
       },
-      jsPlugins: ['eslint-plugin-zod'],
     },
     {
       files: ['src/rules-namespace/union-intersection-style-method.ts'],
       rules: {
         'zod/union-intersection-style': ['error', { style: 'method' }],
       },
-      jsPlugins: ['eslint-plugin-zod'],
     },
     {
       files: ['src/rules-named/*.ts'],
       rules: {
         'zod/consistent-import': ['off'],
       },
-      jsPlugins: ['eslint-plugin-zod'],
     },
     {
       files: ['src/rules-named-z/*.ts'],
@@ -291,7 +159,6 @@ export default defineConfig({
           },
         ],
       },
-      jsPlugins: ['eslint-plugin-zod'],
     },
   ],
 });

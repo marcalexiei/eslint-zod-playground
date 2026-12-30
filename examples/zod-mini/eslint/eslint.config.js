@@ -8,22 +8,11 @@ export default defineConfig(
   eslint.configs.recommended,
   tseslint.configs.recommended,
   {
-    languageOptions: {
-      parserOptions: {
-        projectService: {
-          allowDefaultProject: ['eslint.config.js'],
-        },
-        tsconfigRootDir: import.meta.dirname,
-      },
-    },
-  },
-  {
     ...eslintPluginZodMini.configs.recommended,
     files: ['src/**'],
   },
   {
-    // `z.custom()` without arguments also lacks an error message, so disable
-    // `require-error-message` here to isolate the `no-empty-custom-schema` error.
+    // `z.custom()` without arguments also lacks an error message.
     files: ['src/rules-namespace/no-empty-custom-schema.ts'],
     rules: {
       'zod-mini/require-error-message': ['off'],
