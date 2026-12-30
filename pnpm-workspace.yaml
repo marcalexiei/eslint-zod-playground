@@ -6,15 +6,15 @@ catalog:
   '@hono/zod-openapi': 1.6.4
   '@marcalexiei/oxfmt-config': 2.0.2
   '@types/node': 26.6.6
-  eslint: 10.15.0
+  eslint: 10.17.0
   eslint-plugin-zod: 5.6.4
   eslint-plugin-zod-core: 2.3.4
   eslint-plugin-zod-mini: 2.5.4
   hono: 5.0.2
   oxfmt: 0.84.0
-  oxlint: 1.94.0
+  oxlint: 1.99.0
   typescript: 6.0.3
-  typescript-eslint: 8.73.0
+  typescript-eslint: 8.77.0
   zod: 4.6.7
 
 minimumReleaseAge: 1440 # 1 day
