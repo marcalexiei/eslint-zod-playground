@@ -2,6 +2,7 @@ exports[`rules-named > no-any-schema 1`] = `
 [
   {
     "filename": "src/rules-named/no-any-schema.ts",
+    "line": 3,
     "message": "Using \`z.any()\` is not allowed. Please use a more specific schema.",
     "code": "zod(no-any-schema)",
     "severity": "error"
@@ -13,12 +14,14 @@ exports[`rules-named-z > consistent-import 1`] = `
 [
   {
     "filename": "src/rules-named-z/consistent-import.ts",
+    "line": 2,
     "message": "Use a named import for Zod.",
     "code": "zod(consistent-import)",
     "severity": "error"
   },
   {
     "filename": "src/rules-named-z/consistent-import.ts",
+    "line": 3,
     "message": "Use a named import for Zod.",
     "code": "zod(consistent-import)",
     "severity": "error"
@@ -30,6 +33,7 @@ exports[`rules-named-z > no-any-schema 1`] = `
 [
   {
     "filename": "src/rules-named-z/no-any-schema.ts",
+    "line": 3,
     "message": "Using \`z.any()\` is not allowed. Please use a more specific schema.",
     "code": "zod(no-any-schema)",
     "severity": "error"
@@ -41,6 +45,7 @@ exports[`rules-namespace > array-style-function 1`] = `
 [
   {
     "filename": "src/rules-namespace/array-style-function.ts",
+    "line": 3,
     "message": "Use z.array(schema) instead of schema.array().",
     "code": "zod(array-style)",
     "severity": "error"
@@ -52,6 +57,7 @@ exports[`rules-namespace > array-style-method 1`] = `
 [
   {
     "filename": "src/rules-namespace/array-style-method.ts",
+    "line": 4,
     "message": "Use schema.array() instead of z.array(schema).",
     "code": "zod(array-style)",
     "severity": "error"
@@ -63,18 +69,21 @@ exports[`rules-namespace > consistent-import 1`] = `
 [
   {
     "filename": "src/rules-namespace/consistent-import.ts",
+    "line": 1,
     "message": "Use a namespace import for Zod.",
     "code": "zod(consistent-import)",
     "severity": "error"
   },
   {
     "filename": "src/rules-namespace/consistent-import.ts",
+    "line": 2,
     "message": "Use a namespace import for Zod.",
     "code": "zod(consistent-import)",
     "severity": "error"
   },
   {
     "filename": "src/rules-namespace/consistent-import.ts",
+    "line": 3,
     "message": "Use a namespace import for Zod.",
     "code": "zod(consistent-import)",
     "severity": "error"
@@ -86,6 +95,7 @@ exports[`rules-namespace > consistent-import-source 1`] = `
 [
   {
     "filename": "src/rules-namespace/consistent-import-source.ts",
+    "line": 1,
     "message": "\\"zod/v3\\" is not allowed. Available values are: \\"zod\\"",
     "code": "zod(consistent-import-source)",
     "severity": "error"
@@ -97,6 +107,7 @@ exports[`rules-namespace > consistent-object-property-key-style 1`] = `
 [
   {
     "filename": "src/rules-namespace/consistent-object-property-key-style.ts",
+    "line": 3,
     "message": "Property key \\"first_name\\" should be camelCase.",
     "code": "zod(consistent-object-property-key-style)",
     "severity": "error"
@@ -108,18 +119,21 @@ exports[`rules-namespace > consistent-object-schema-type 1`] = `
 [
   {
     "filename": "src/rules-namespace/consistent-object-schema-type.ts",
+    "line": 3,
     "message": "Inconsistent Zod object schema method 'looseObject'. Allowed: object.",
     "code": "zod(consistent-object-schema-type)",
     "severity": "error"
   },
   {
     "filename": "src/rules-namespace/consistent-object-schema-type.ts",
+    "line": 4,
     "message": "Inconsistent Zod object schema method 'strictObject'. Allowed: object.",
     "code": "zod(consistent-object-schema-type)",
     "severity": "error"
   },
   {
     "filename": "src/rules-namespace/consistent-object-schema-type.ts",
+    "line": 6,
     "message": "Inconsistent Zod object schema method 'looseObject'. Allowed: object.",
     "code": "zod(consistent-object-schema-type)",
     "severity": "error"
@@ -131,6 +145,7 @@ exports[`rules-namespace > consistent-schema-var-name 1`] = `
 [
   {
     "filename": "src/rules-namespace/consistent-schema-var-name.ts",
+    "line": 3,
     "message": "Rename this Zod schema to \\"testSchema\\"",
     "code": "zod(consistent-schema-var-name)",
     "severity": "error"
@@ -142,12 +157,14 @@ exports[`rules-namespace > no-any-schema 1`] = `
 [
   {
     "filename": "src/rules-namespace/no-any-schema.ts",
+    "line": 3,
     "message": "Using \`z.any()\` is not allowed. Please use a more specific schema.",
     "code": "zod(no-any-schema)",
     "severity": "error"
   },
   {
     "filename": "src/rules-namespace/no-any-schema.ts",
+    "line": 5,
     "message": "Using \`z.any()\` is not allowed. Please use a more specific schema.",
     "code": "zod(no-any-schema)",
     "severity": "error"
@@ -159,12 +176,14 @@ exports[`rules-namespace > no-conflicting-checks 1`] = `
 [
   {
     "filename": "src/rules-namespace/no-conflicting-checks.ts",
+    "line": 3,
     "message": "These checks can never all pass: \`min(5)\` conflicts with \`max(2)\`.",
     "code": "zod(no-conflicting-checks)",
     "severity": "error"
   },
   {
     "filename": "src/rules-namespace/no-conflicting-checks.ts",
+    "line": 6,
     "message": "These checks can never all pass: \`min(5)\` on \`nameSchema\` conflicts with \`max(2)\`.",
     "code": "zod(no-conflicting-checks)",
     "severity": "error"
@@ -176,30 +195,35 @@ exports[`rules-namespace > no-duplicate-schema-methods 1`] = `
 [
   {
     "filename": "src/rules-namespace/no-duplicate-schema-methods.ts",
+    "line": 3,
     "message": "Method \`.trim()\` is called more than once in this schema chain.",
     "code": "zod(no-duplicate-schema-methods)",
     "severity": "error"
   },
   {
     "filename": "src/rules-namespace/no-duplicate-schema-methods.ts",
+    "line": 5,
     "message": "\`min(1)\` is redundant: \`min(5)\` already implies it.",
     "code": "zod(no-conflicting-checks)",
     "severity": "error"
   },
   {
     "filename": "src/rules-namespace/no-duplicate-schema-methods.ts",
+    "line": 5,
     "message": "Method \`.min()\` is called more than once in this schema chain.",
     "code": "zod(no-duplicate-schema-methods)",
     "severity": "error"
   },
   {
     "filename": "src/rules-namespace/no-duplicate-schema-methods.ts",
+    "line": 7,
     "message": "Method \`.optional()\` is called more than once in this schema chain.",
     "code": "zod(no-duplicate-schema-methods)",
     "severity": "error"
   },
   {
     "filename": "src/rules-namespace/no-duplicate-schema-methods.ts",
+    "line": 10,
     "message": "Method \`.optional()\` is already called on \`nameSchema\`.",
     "code": "zod(no-duplicate-schema-methods)",
     "severity": "error"
@@ -211,24 +235,28 @@ exports[`rules-namespace > no-duplicate-union-members 1`] = `
 [
   {
     "filename": "src/rules-namespace/no-duplicate-union-members.ts",
+    "line": 3,
     "message": "Duplicate member: it repeats the one on line 3.",
     "code": "zod(no-duplicate-union-members)",
     "severity": "error"
   },
   {
     "filename": "src/rules-namespace/no-duplicate-union-members.ts",
+    "line": 5,
     "message": "Duplicate member: it repeats the one on line 5.",
     "code": "zod(no-duplicate-union-members)",
     "severity": "error"
   },
   {
     "filename": "src/rules-namespace/no-duplicate-union-members.ts",
+    "line": 7,
     "message": "Duplicate member: it repeats the one on line 7.",
     "code": "zod(no-duplicate-union-members)",
     "severity": "error"
   },
   {
     "filename": "src/rules-namespace/no-duplicate-union-members.ts",
+    "line": 11,
     "message": "Duplicate member: it repeats the one on line 11, which makes the schema throw.",
     "code": "zod(no-duplicate-union-members)",
     "severity": "error"
@@ -240,6 +268,7 @@ exports[`rules-namespace > no-dynamic-schema-value 1`] = `
 [
   {
     "filename": "src/rules-namespace/no-dynamic-schema-value.ts",
+    "line": 3,
     "message": "This value must be a literal or an imported binding to be hoistable by tools like \`zod-compiler\`.",
     "code": "zod(no-dynamic-schema-value)",
     "severity": "error"
@@ -251,14 +280,16 @@ exports[`rules-namespace > no-empty-custom-schema 1`] = `
 [
   {
     "filename": "src/rules-namespace/no-empty-custom-schema.ts",
-    "message": "Custom refinements must include an error message",
-    "code": "zod(require-error-message)",
+    "line": 3,
+    "message": "You should provide a validate function within \`z.custom()\`",
+    "code": "zod(no-empty-custom-schema)",
     "severity": "error"
   },
   {
     "filename": "src/rules-namespace/no-empty-custom-schema.ts",
-    "message": "You should provide a validate function within \`z.custom()\`",
-    "code": "zod(no-empty-custom-schema)",
+    "line": 3,
+    "message": "Custom refinements must include an error message",
+    "code": "zod(require-error-message)",
     "severity": "error"
   }
 ]
@@ -268,6 +299,7 @@ exports[`rules-namespace > no-function-scoped-schema 1`] = `
 [
   {
     "filename": "src/rules-namespace/no-function-scoped-schema.ts",
+    "line": 4,
     "message": "This schema is constructed inside a function and rebuilt on every call. Declare it once at module scope instead.",
     "code": "zod(no-function-scoped-schema)",
     "severity": "error"
@@ -279,18 +311,21 @@ exports[`rules-namespace > no-number-schema-with-int 1`] = `
 [
   {
     "filename": "src/rules-namespace/no-number-schema-with-int.ts",
+    "line": 3,
     "message": "\`z.number().int()\` is considered legacy. Use \`z.int()\` instead.",
     "code": "zod(no-number-schema-with-int)",
     "severity": "error"
   },
   {
     "filename": "src/rules-namespace/no-number-schema-with-int.ts",
+    "line": 4,
     "message": "\`z.number().int()\` is considered legacy. Use \`z.int()\` instead.",
     "code": "zod(no-number-schema-with-int)",
     "severity": "error"
   },
   {
     "filename": "src/rules-namespace/no-number-schema-with-int.ts",
+    "line": 5,
     "message": "\`z.number().int()\` is considered legacy. Use \`z.int()\` instead.",
     "code": "zod(no-number-schema-with-int)",
     "severity": "error"
@@ -302,6 +337,7 @@ exports[`rules-namespace > no-optional-and-default-together 1`] = `
 [
   {
     "filename": "src/rules-namespace/no-optional-and-default-together.ts",
+    "line": 3,
     "message": "Using both \`.optional()\` and \`.default()\` is redundant. A schema with a default value is already optional.",
     "code": "zod(no-optional-and-default-together)",
     "severity": "error"
@@ -313,6 +349,7 @@ exports[`rules-namespace > no-reshape-on-refined-object 1`] = `
 [
   {
     "filename": "src/rules-namespace/no-reshape-on-refined-object.ts",
+    "line": 5,
     "message": "\`.pick()\` throws on an object schema that has refinements. Reshape the object before refining it.",
     "code": "zod(no-reshape-on-refined-object)",
     "severity": "error"
@@ -324,6 +361,7 @@ exports[`rules-namespace > no-throw-in-refine 1`] = `
 [
   {
     "filename": "src/rules-namespace/no-throw-in-refine.ts",
+    "line": 5,
     "message": "Do not throw errors directly inside a z.refine callback.",
     "code": "zod(no-throw-in-refine)",
     "severity": "error"
@@ -335,6 +373,7 @@ exports[`rules-namespace > no-unknown-schema 1`] = `
 [
   {
     "filename": "src/rules-namespace/no-unknown-schema.ts",
+    "line": 3,
     "message": "Using \`z.unknown()\` is not allowed. Please use a more specific schema.",
     "code": "zod(no-unknown-schema)",
     "severity": "error"
@@ -346,6 +385,7 @@ exports[`rules-namespace > no-unnecessary-readonly 1`] = `
 [
   {
     "filename": "src/rules-namespace/no-unnecessary-readonly.ts",
+    "line": 3,
     "message": "\`readonly\` does not change the output of an already-immutable schema.",
     "code": "zod(no-unnecessary-readonly)",
     "severity": "error"
@@ -357,12 +397,14 @@ exports[`rules-namespace > prefer-enum-over-literal-union 1`] = `
 [
   {
     "filename": "src/rules-namespace/prefer-enum-over-literal-union.ts",
+    "line": 3,
     "message": "Replace this union of string literals with \`z.enum()\`.",
     "code": "zod(prefer-enum-over-literal-union)",
     "severity": "error"
   },
   {
     "filename": "src/rules-namespace/prefer-enum-over-literal-union.ts",
+    "line": 7,
     "message": "Replace this union of string literals with \`z.enum()\`.",
     "code": "zod(prefer-enum-over-literal-union)",
     "severity": "error"
@@ -374,6 +416,7 @@ exports[`rules-namespace > prefer-map-set-size-over-min-max 1`] = `
 [
   {
     "filename": "src/rules-namespace/prefer-map-set-size-over-min-max.ts",
+    "line": 3,
     "message": "Use \`.size(n)\` instead of \`.min(n)\` and \`.max(n)\` with the same value.",
     "code": "zod(prefer-map-set-size-over-min-max)",
     "severity": "error"
@@ -385,6 +428,7 @@ exports[`rules-namespace > prefer-meta 1`] = `
 [
   {
     "filename": "src/rules-namespace/prefer-meta.ts",
+    "line": 3,
     "message": "The \`.describe()\` method still exists for compatibility with Zod 3, but \`.meta()\` is now the recommended approach.",
     "code": "zod(prefer-meta)",
     "severity": "error"
@@ -396,12 +440,14 @@ exports[`rules-namespace > prefer-meta-last 1`] = `
 [
   {
     "filename": "src/rules-namespace/prefer-meta-last.ts",
+    "line": 3,
     "message": "The \`.meta()\` methods should be the last one called",
     "code": "zod(prefer-meta-last)",
     "severity": "error"
   },
   {
     "filename": "src/rules-namespace/prefer-meta-last.ts",
+    "line": 14,
     "message": "The \`.meta()\` methods should be the last one called",
     "code": "zod(prefer-meta-last)",
     "severity": "error"
@@ -413,6 +459,7 @@ exports[`rules-namespace > prefer-nullish 1`] = `
 [
   {
     "filename": "src/rules-namespace/prefer-nullish.ts",
+    "line": 3,
     "message": "Combining \`.optional()\` and \`.nullable()\` is redundant. Use \`.nullish()\` instead.",
     "code": "zod(prefer-nullish)",
     "severity": "error"
@@ -424,6 +471,7 @@ exports[`rules-namespace > prefer-string-length-over-min-max 1`] = `
 [
   {
     "filename": "src/rules-namespace/prefer-string-length-over-min-max.ts",
+    "line": 3,
     "message": "Use \`.length(n)\` instead of \`.min(n)\` and \`.max(n)\` with the same value.",
     "code": "zod(prefer-string-length-over-min-max)",
     "severity": "error"
@@ -435,6 +483,7 @@ exports[`rules-namespace > prefer-string-schema-with-trim 1`] = `
 [
   {
     "filename": "src/rules-namespace/prefer-string-schema-with-trim.ts",
+    "line": 3,
     "message": "\`z.string()\` schemas should use \`.trim()\`.",
     "code": "zod(prefer-string-schema-with-trim)",
     "severity": "error"
@@ -446,6 +495,7 @@ exports[`rules-namespace > prefer-trim-before-string-length-checks 1`] = `
 [
   {
     "filename": "src/rules-namespace/prefer-trim-before-string-length-checks.ts",
+    "line": 3,
     "message": "\`.trim()\` must be called before length checks (\`.min()\`, \`.max()\`, \`.length()\`, \`.nonempty()\`) to ensure accurate validation.",
     "code": "zod(prefer-trim-before-string-length-checks)",
     "severity": "error"
@@ -457,6 +507,7 @@ exports[`rules-namespace > prefer-tuple-over-array-length 1`] = `
 [
   {
     "filename": "src/rules-namespace/prefer-tuple-over-array-length.ts",
+    "line": 3,
     "message": "Prefer \`z.tuple()\` over a length-constrained \`z.array()\` so the length is preserved in the inferred type.",
     "code": "zod(prefer-tuple-over-array-length)",
     "severity": "error"
@@ -468,6 +519,7 @@ exports[`rules-namespace > prefer-validate 1`] = `
 [
   {
     "filename": "src/rules-namespace/prefer-validate.ts",
+    "line": 5,
     "message": "Prefer \`validate\` when only parse success is used.",
     "code": "zod(prefer-validate)",
     "severity": "error"
@@ -479,12 +531,14 @@ exports[`rules-namespace > require-brand-type-parameter 1`] = `
 [
   {
     "filename": "src/rules-namespace/require-brand-type-parameter.ts",
+    "line": 3,
     "message": "Type parameter is required when using \`.brand()\`",
     "code": "zod(require-brand-type-parameter)",
     "severity": "error"
   },
   {
     "filename": "src/rules-namespace/require-brand-type-parameter.ts",
+    "line": 4,
     "message": "Type parameter is required when using \`.brand()\`",
     "code": "zod(require-brand-type-parameter)",
     "severity": "error"
@@ -496,24 +550,28 @@ exports[`rules-namespace > require-error-message 1`] = `
 [
   {
     "filename": "src/rules-namespace/require-error-message.ts",
+    "line": 4,
     "message": "Custom refinements must include an error message",
     "code": "zod(require-error-message)",
     "severity": "error"
   },
   {
     "filename": "src/rules-namespace/require-error-message.ts",
+    "line": 5,
     "message": "Custom refinements must include an error message",
     "code": "zod(require-error-message)",
     "severity": "error"
   },
   {
     "filename": "src/rules-namespace/require-error-message.ts",
+    "line": 8,
     "message": "Custom refinements must include an error message",
     "code": "zod(require-error-message)",
     "severity": "error"
   },
   {
     "filename": "src/rules-namespace/require-error-message.ts",
+    "line": 9,
     "message": "Custom refinements must include an error message",
     "code": "zod(require-error-message)",
     "severity": "error"
@@ -525,6 +583,7 @@ exports[`rules-namespace > schema-error-property-style 1`] = `
 [
   {
     "filename": "src/rules-namespace/schema-error-property-style.ts",
+    "line": 4,
     "message": "Error message must follow the pattern \\"Literal,TemplateLiteral\\" (e.g., 'error message'). Found: () => 'my error'.",
     "code": "zod(schema-error-property-style)",
     "severity": "error"
@@ -536,12 +595,14 @@ exports[`rules-namespace > union-intersection-style-function 1`] = `
 [
   {
     "filename": "src/rules-namespace/union-intersection-style-function.ts",
+    "line": 3,
     "message": "Use z.union() instead of schema.or().",
     "code": "zod(union-intersection-style)",
     "severity": "error"
   },
   {
     "filename": "src/rules-namespace/union-intersection-style-function.ts",
+    "line": 5,
     "message": "Use z.intersection() instead of schema.and().",
     "code": "zod(union-intersection-style)",
     "severity": "error"
@@ -553,12 +614,14 @@ exports[`rules-namespace > union-intersection-style-method 1`] = `
 [
   {
     "filename": "src/rules-namespace/union-intersection-style-method.ts",
+    "line": 3,
     "message": "Use schema.or() instead of z.union().",
     "code": "zod(union-intersection-style)",
     "severity": "error"
   },
   {
     "filename": "src/rules-namespace/union-intersection-style-method.ts",
+    "line": 5,
     "message": "Use schema.and() instead of z.intersection().",
     "code": "zod(union-intersection-style)",
     "severity": "error"
