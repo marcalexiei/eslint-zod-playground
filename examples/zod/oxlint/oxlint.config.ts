@@ -261,6 +261,20 @@ export default defineConfig({
       jsPlugins: ['eslint-plugin-zod'],
     },
     {
+      files: ['src/rules-namespace/union-intersection-style-function.ts'],
+      rules: {
+        'zod/union-intersection-style': ['error'],
+      },
+      jsPlugins: ['eslint-plugin-zod'],
+    },
+    {
+      files: ['src/rules-namespace/union-intersection-style-method.ts'],
+      rules: {
+        'zod/union-intersection-style': ['error', { style: 'method' }],
+      },
+      jsPlugins: ['eslint-plugin-zod'],
+    },
+    {
       files: ['src/rules-named/*.ts'],
       rules: {
         'zod/consistent-import': ['off'],

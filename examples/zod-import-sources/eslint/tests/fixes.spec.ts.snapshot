@@ -1,0 +1,43 @@
+exports[`consistent-import 1`] = `
+null
+`;
+
+exports[`consistent-import-source 1`] = `
+null
+`;
+
+exports[`consistent-import-source-default 1`] = `
+null
+`;
+
+exports[`consistent-import-source-named 1`] = `
+null
+`;
+
+exports[`default-export 1`] = `
+null
+`;
+
+exports[`hono 1`] = `
+null
+`;
+
+exports[`hono-aliased 1`] = `
+null
+`;
+
+exports[`openapi-chain 1`] = `
+null
+`;
+
+exports[`re-export 1`] = `
+null
+`;
+
+exports[`type-only-import 1`] = `
+"import type { z } from '@hono/zod-openapi';\\n\\nimport type { UserSchema } from './type-reference.ts';\\n\\nexport type User = z.output<typeof UserSchema>;\\n"
+`;
+
+exports[`type-reference 1`] = `
+"import { z } from '@hono/zod-openapi';\\n\\nexport const UserSchema = z.object({ id: z.uuid() });\\n\\nexport type User = z.output<typeof UserSchema>;\\n"
+`;
