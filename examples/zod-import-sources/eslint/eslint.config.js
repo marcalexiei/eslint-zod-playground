@@ -45,14 +45,10 @@ export default defineConfig(
     },
   },
   {
-    files: [
-      'src/rules/consistent-import-source.ts',
-      'src/rules/consistent-import-source-default.ts',
-      'src/rules/consistent-import-source-named.ts',
-    ],
+    files: ['src/rules/consistent-import-source*.ts'],
     rules: {
       'zod/consistent-import-source': ['error', { sources: ['#zod-default', '@hono/zod-openapi'] }],
-      // Would also report these zod imports; Oxlint enables it for `consistent-import.ts` only.
+      // Would also report these zod imports.
       'zod/consistent-import': 'off',
     },
   },

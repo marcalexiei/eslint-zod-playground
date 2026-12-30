@@ -1,7 +1,6 @@
 import { z } from '@hono/zod-openapi';
 
-// `.openapi()` reads `.meta()` differently depending on where it is called,
-// so a misplaced `.meta()` is reported without a fix.
+// `.openapi()` reads `.meta()` by position, so a misplaced one is reported without a fix.
 export const UserSchema = z
   .object({
     name: z.string().meta({ description: 'Name' }).openapi({ example: 'John Doe' }),

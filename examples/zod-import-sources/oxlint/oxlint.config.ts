@@ -38,11 +38,7 @@ export default defineConfig({
       },
     },
     {
-      files: [
-        'src/rules/consistent-import-source.ts',
-        'src/rules/consistent-import-source-default.ts',
-        'src/rules/consistent-import-source-named.ts',
-      ],
+      files: ['src/rules/consistent-import-source*.ts'],
       rules: {
         'zod/consistent-import-source': [
           'error',

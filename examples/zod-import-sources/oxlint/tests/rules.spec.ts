@@ -7,16 +7,25 @@ import { runOxlint } from './test-utils.ts';
 
 const rulesPath = path.join(import.meta.dirname, '../src/rules');
 
+const tsConfig = runOxlint(rulesPath);
+const jsonConfig = runOxlint(rulesPath, 'oxlintrc.json');
+
+it('both configs exit with the same code', () => {
+  assert.equal(jsonConfig.code, tsConfig.code);
+});
+
 for (const file of fs.readdirSync(rulesPath)) {
   describe(path.parse(file).name, () => {
-    const filePath = path.join(rulesPath, file);
+    // Oxlint reports files in no fixed order, so compare them one by one.
+    const ofFile = ({ filename }: { filename: string }) => path.basename(filename) === file;
+    const diagnostics = tsConfig.diagnostics.filter(ofFile);
 
     it('oxlint.config.ts', (t) => {
-      t.assert.snapshot(runOxlint(filePath).diagnostics);
+      t.assert.snapshot(diagnostics);
     });
 
     it('oxlintrc.json reads the same settings', () => {
-      assert.deepEqual(runOxlint(filePath, 'oxlintrc.json'), runOxlint(filePath));
+      assert.deepEqual(jsonConfig.diagnostics.filter(ofFile), diagnostics);
     });
   });
 }
