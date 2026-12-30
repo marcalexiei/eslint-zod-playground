@@ -26,6 +26,23 @@ exports[`rules-namespace > consistent-schema-output-type-style 1`] = `
 ]
 `;
 
+exports[`rules-namespace > no-duplicate-union-members 1`] = `
+[
+  {
+    "filename": "src/rules-namespace/no-duplicate-union-members.ts",
+    "message": "Duplicate member: it repeats the one on line 3.",
+    "code": "zod-core(no-duplicate-union-members)",
+    "severity": "error"
+  },
+  {
+    "filename": "src/rules-namespace/no-duplicate-union-members.ts",
+    "message": "Duplicate member: it repeats the one on line 5.",
+    "code": "zod-core(no-duplicate-union-members)",
+    "severity": "error"
+  }
+]
+`;
+
 exports[`rules-namespace > prefer-validate 1`] = `
 [
   {

@@ -23,6 +23,21 @@ exports[`rules-namespace > consistent-schema-output-type-style 1`] = `
 ]
 `;
 
+exports[`rules-namespace > no-duplicate-union-members 1`] = `
+[
+  {
+    "ruleId": "zod-core/no-duplicate-union-members",
+    "line": 3,
+    "message": "Duplicate member: it repeats the one on line 3."
+  },
+  {
+    "ruleId": "zod-core/no-duplicate-union-members",
+    "line": 5,
+    "message": "Duplicate member: it repeats the one on line 5."
+  }
+]
+`;
+
 exports[`rules-namespace > prefer-validate 1`] = `
 [
   {

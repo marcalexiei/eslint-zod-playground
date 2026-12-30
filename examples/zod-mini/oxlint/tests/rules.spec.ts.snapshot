@@ -135,7 +135,13 @@ exports[`rules-namespace > no-conflicting-checks 1`] = `
 [
   {
     "filename": "src/rules-namespace/no-conflicting-checks.ts",
-    "message": "This schema can never match: \`minLength(5)\` conflicts with \`maxLength(2)\`.",
+    "message": "These checks can never all pass: \`minLength(5)\` conflicts with \`maxLength(2)\`.",
+    "code": "zod-mini(no-conflicting-checks)",
+    "severity": "error"
+  },
+  {
+    "filename": "src/rules-namespace/no-conflicting-checks.ts",
+    "message": "These checks can never all pass: \`minLength(5)\` on \`nameSchema\` conflicts with \`maxLength(2)\`.",
     "code": "zod-mini(no-conflicting-checks)",
     "severity": "error"
   }
@@ -146,8 +152,37 @@ exports[`rules-namespace > no-duplicate-schema-methods 1`] = `
 [
   {
     "filename": "src/rules-namespace/no-duplicate-schema-methods.ts",
-    "message": "Method \`.brand()\` is called more than once in this schema chain.",
+    "message": "\`trim()\` is applied more than once in this schema chain.",
     "code": "zod-mini(no-duplicate-schema-methods)",
+    "severity": "error"
+  }
+]
+`;
+
+exports[`rules-namespace > no-duplicate-union-members 1`] = `
+[
+  {
+    "filename": "src/rules-namespace/no-duplicate-union-members.ts",
+    "message": "Duplicate member: it repeats the one on line 3.",
+    "code": "zod-mini(no-duplicate-union-members)",
+    "severity": "error"
+  },
+  {
+    "filename": "src/rules-namespace/no-duplicate-union-members.ts",
+    "message": "Duplicate member: it repeats the one on line 5.",
+    "code": "zod-mini(no-duplicate-union-members)",
+    "severity": "error"
+  },
+  {
+    "filename": "src/rules-namespace/no-duplicate-union-members.ts",
+    "message": "Duplicate member: it repeats the one on line 7.",
+    "code": "zod-mini(no-duplicate-union-members)",
+    "severity": "error"
+  },
+  {
+    "filename": "src/rules-namespace/no-duplicate-union-members.ts",
+    "message": "Duplicate member: it repeats the one on line 11, which makes the schema throw.",
+    "code": "zod-mini(no-duplicate-union-members)",
     "severity": "error"
   }
 ]
@@ -256,7 +291,7 @@ exports[`rules-namespace > no-unnecessary-readonly 1`] = `
 [
   {
     "filename": "src/rules-namespace/no-unnecessary-readonly.ts",
-    "message": "\`readonly\` has no effect on an already-immutable schema; remove it.",
+    "message": "\`readonly\` does not change the output of an already-immutable schema.",
     "code": "zod-mini(no-unnecessary-readonly)",
     "severity": "error"
   }

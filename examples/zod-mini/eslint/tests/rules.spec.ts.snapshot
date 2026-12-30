@@ -123,7 +123,12 @@ exports[`rules-namespace > no-conflicting-checks 1`] = `
   {
     "ruleId": "zod-mini/no-conflicting-checks",
     "line": 3,
-    "message": "This schema can never match: \`minLength(5)\` conflicts with \`maxLength(2)\`."
+    "message": "These checks can never all pass: \`minLength(5)\` conflicts with \`maxLength(2)\`."
+  },
+  {
+    "ruleId": "zod-mini/no-conflicting-checks",
+    "line": 6,
+    "message": "These checks can never all pass: \`minLength(5)\` on \`nameSchema\` conflicts with \`maxLength(2)\`."
   }
 ]
 `;
@@ -133,7 +138,32 @@ exports[`rules-namespace > no-duplicate-schema-methods 1`] = `
   {
     "ruleId": "zod-mini/no-duplicate-schema-methods",
     "line": 3,
-    "message": "Method \`.brand()\` is called more than once in this schema chain."
+    "message": "\`trim()\` is applied more than once in this schema chain."
+  }
+]
+`;
+
+exports[`rules-namespace > no-duplicate-union-members 1`] = `
+[
+  {
+    "ruleId": "zod-mini/no-duplicate-union-members",
+    "line": 3,
+    "message": "Duplicate member: it repeats the one on line 3."
+  },
+  {
+    "ruleId": "zod-mini/no-duplicate-union-members",
+    "line": 5,
+    "message": "Duplicate member: it repeats the one on line 5."
+  },
+  {
+    "ruleId": "zod-mini/no-duplicate-union-members",
+    "line": 7,
+    "message": "Duplicate member: it repeats the one on line 7."
+  },
+  {
+    "ruleId": "zod-mini/no-duplicate-union-members",
+    "line": 11,
+    "message": "Duplicate member: it repeats the one on line 11, which makes the schema throw."
   }
 ]
 `;
@@ -233,7 +263,7 @@ exports[`rules-namespace > no-unnecessary-readonly 1`] = `
   {
     "ruleId": "zod-mini/no-unnecessary-readonly",
     "line": 3,
-    "message": "\`readonly\` has no effect on an already-immutable schema; remove it."
+    "message": "\`readonly\` does not change the output of an already-immutable schema."
   }
 ]
 `;

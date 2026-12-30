@@ -5,3 +5,6 @@ z.string().trim().min(1).max(5).trim();
 z.string().min(1).max(10).min(5);
 
 z.string().optional().optional();
+
+const nameSchema = z.string().trim().optional();
+nameSchema.optional();
