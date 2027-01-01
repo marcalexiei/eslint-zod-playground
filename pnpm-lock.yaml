@@ -198,8 +198,8 @@ catalogs:
       specifier: 2.5.4
       version: 2.5.4
     hono:
-      specifier: 5.0.2
-      version: 5.0.2
+      specifier: 5.0.5
+      version: 5.0.5
     oxfmt:
       specifier: 0.84.0
       version: 0.84.0
@@ -278,10 +278,10 @@ importers:
     dependencies:
       '@hono/zod-openapi':
         specifier: 'catalog:'
-        version: 1.6.4(hono@5.0.2)(zod@4.6.7)
+        version: 1.6.4(hono@5.0.5)(zod@4.6.7)
       hono:
         specifier: 'catalog:'
-        version: 5.0.2
+        version: 5.0.5
       zod:
         specifier: 'catalog:'
         version: 4.6.7
@@ -309,10 +309,10 @@ importers:
     dependencies:
       '@hono/zod-openapi':
         specifier: 'catalog:'
-        version: 1.6.4(hono@5.0.2)(zod@4.6.7)
+        version: 1.6.4(hono@5.0.5)(zod@4.6.7)
       hono:
         specifier: 'catalog:'
-        version: 5.0.2
+        version: 5.0.5
       zod:
         specifier: 'catalog:'
         version: 4.6.7
@@ -1013,8 +1013,8 @@ packages:
     resolution: {integrity: sha512-iZyKG96/JwPz1N55vj2Ie2vXbhu440zfUfJvSwEqEbeLluk7NnapfGqa7LH0mOsnDxTF85Mx8/dyR6HfqcbmbQ==}
     engines: {node: '>=20'}
 
-  hono@5.0.2:
-    resolution: {integrity: sha512-vaAqPgcBs82Oe037YZbFX8gzufCZ6iUQWuRRbAdOI1Gw2CWXaJ0Ytdi0BAFyiKfMn6t7HimkOWtpldE9ne547w==}
+  hono@5.0.5:
+    resolution: {integrity: sha512-mvf36xYOsOlniL5LK7y1wyFKoF3YjoMDn82/IXNgTsYy9XXkpgr3/sfasrgo+ezNMwFjdS9uTOIjiHvtSztumw==}
     engines: {node: '>=22.12.0'}
 
   hookified@1.15.1:
@@ -1269,17 +1269,17 @@ snapshots:
       '@eslint/core': 1.2.1
       levn: 0.4.1
 
-  '@hono/zod-openapi@1.6.4(hono@5.0.2)(zod@4.6.7)':
+  '@hono/zod-openapi@1.6.4(hono@5.0.5)(zod@4.6.7)':
     dependencies:
       '@asteasolutions/zod-to-openapi': 9.2.0(zod@4.6.7)
-      '@hono/zod-validator': 0.9.1(hono@5.0.2)(zod@4.6.7)
-      hono: 5.0.2
+      '@hono/zod-validator': 0.9.1(hono@5.0.5)(zod@4.6.7)
+      hono: 5.0.5
       openapi3-ts: 4.6.3
       zod: 4.6.7
 
-  '@hono/zod-validator@0.9.1(hono@5.0.2)(zod@4.6.7)':
+  '@hono/zod-validator@0.9.1(hono@5.0.5)(zod@4.6.7)':
     dependencies:
-      hono: 5.0.2
+      hono: 5.0.5
       zod: 4.6.7
 
   '@humanfs/core@0.19.2':
@@ -1713,7 +1713,7 @@ snapshots:
     dependencies:
       hookified: 1.15.1
 
-  hono@5.0.2: {}
+  hono@5.0.5: {}
 
   hookified@1.15.1: {}
 
