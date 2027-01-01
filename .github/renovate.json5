@@ -1,0 +1,17 @@
+{
+  $schema: 'https://docs.renovatebot.com/renovate-schema.json',
+
+  extends: ['github>marcalexiei/configs:renovate-preset.json5'],
+
+  // Drops the preset's `examples` exclusion: they are the workspace packages.
+  ignorePaths: ['**/node_modules/**'],
+
+  packageRules: [
+    {
+      matchPackageNames: ['@eslint/js', 'eslint', 'typescript-eslint', 'oxlint'],
+      groupName: 'eslint',
+    },
+    // The subjects of this playground.
+    { matchPackageNames: ['zod', 'eslint-plugin-zod', 'eslint-plugin-zod-*'], groupName: 'zod' },
+  ],
+}
