@@ -3,7 +3,7 @@ packages:
 
 catalog:
   '@eslint/js': 10.0.1
-  '@hono/zod-openapi': 1.6.4
+  '@hono/zod-openapi': 1.7.0
   '@marcalexiei/oxfmt-config': 2.0.2
   '@types/node': 26.6.6
   eslint: 10.17.0
